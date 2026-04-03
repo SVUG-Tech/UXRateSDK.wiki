@@ -6,6 +6,18 @@ Get UXRateSDK running in your iOS app in four steps.
 
 Call `UXRate.configure` as early as possible in your app lifecycle.
 
+**Quick test with mock surveys (no backend needed):**
+
+```swift
+UXRate.configure(apiKey: "YOUR_API_KEY", environment: .mock)
+```
+
+**Production:**
+
+```swift
+UXRate.configure(apiKey: "uxr_your_api_key")
+```
+
 **SwiftUI:**
 
 ```swift
