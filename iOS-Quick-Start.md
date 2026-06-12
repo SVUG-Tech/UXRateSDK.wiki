@@ -9,7 +9,7 @@ Call `UXRate.configure` as early as possible in your app lifecycle.
 **Quick test with mock surveys (no backend needed):**
 
 ```swift
-UXRate.configure(apiKey: "mock")
+UXRate.configure(apiKey: "uxr_your_api_key")
 ```
 
 **Production / development / local:**

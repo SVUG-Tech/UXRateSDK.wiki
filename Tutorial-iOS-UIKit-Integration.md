@@ -134,7 +134,6 @@ Customize SDK behavior:
 UXRate.configure(
     apiKey: "uxr_your_api_key",
     autoTrackScreens: true,         // set false to disable swizzling
-    overlapStrategy: .showFirst,    // .showFirst, .showLast, .showRandom, .showNone
     theme: .auto                    // .auto, .light, .dark
 )
 ```
