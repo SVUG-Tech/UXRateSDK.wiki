@@ -8,10 +8,10 @@ Call `UXRate.configure` once at app startup, **before** `runApp()`:
 **Quick test with mock surveys (no backend needed):**
 
 ```dart
-await UXRate.configure(apiKey: 'YOUR_API_KEY', environment: 'mock');
+await UXRate.configure(apiKey: 'mock');
 ```
 
-**Production:**
+**Production / development / local:**
 
 ```dart
 import 'package:flutter/material.dart';
@@ -23,6 +23,15 @@ void main() async {
   runApp(const MyApp());
 }
 ```
+
+The SDK auto-resolves the backend from the key prefix:
+
+| Prefix | Backend |
+| --- | --- |
+| `uxr_…` | Production |
+| `uxr_dev_…` | Development |
+| `uxr_loc_…` | Local |
+| `mock` | In-memory mock service |
 
 ## 2. Identify the user
 

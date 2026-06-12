@@ -9,14 +9,23 @@ Call `UXRate.configure` as early as possible in your app lifecycle.
 **Quick test with mock surveys (no backend needed):**
 
 ```swift
-UXRate.configure(apiKey: "YOUR_API_KEY", environment: .mock)
+UXRate.configure(apiKey: "mock")
 ```
 
-**Production:**
+**Production / development / local:**
 
 ```swift
 UXRate.configure(apiKey: "uxr_your_api_key")
 ```
+
+The SDK auto-resolves the backend from the API key prefix:
+
+| Prefix | Backend |
+| --- | --- |
+| `uxr_…` | Production (`https://app.uxrate.com`) |
+| `uxr_dev_…` | Development (`https://app-dev.uxrate.com`) |
+| `uxr_loc_…` | Local (`http://localhost:3000`) |
+| `mock` | In-memory mock service (no network) |
 
 **SwiftUI:**
 
